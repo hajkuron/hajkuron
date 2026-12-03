@@ -10,7 +10,7 @@ AI engineer and systems builder, working remote.
 
 Most of what I build lives in private client repositories. The write-ups are on my site:
 
-- [30+ bank accounts, 5 countries, zero bank logins](https://jonkuhar-site.vercel.app/notes/finance-pipeline)
-- [I run my work and life on ten AI agents. Here's the setup.](https://jonkuhar-site.vercel.app/notes/ten-agents)
+- [30+ bank accounts, 5 countries, zero bank logins](https://jonkuhar.com/notes/finance-pipeline)
+- [I run my work and life on ten AI agents. Here's the setup.](https://jonkuhar.com/notes/ten-agents)
 
-[Website](https://jonkuhar-site.vercel.app) · [LinkedIn](https://www.linkedin.com/in/jon-kuhar/)
+[Website](https://jonkuhar.com) · [LinkedIn](https://www.linkedin.com/in/jon-kuhar/)
